@@ -37,7 +37,7 @@
 
 #### Defined in
 
-[SteamRobot.ts:15](https://github.com/vladislav-puzyrev/steam-robot/blob/4bf90fa/src/SteamRobot.ts#L15)
+[SteamRobot.ts:15](https://github.com/vladislav-puzyrev/steam-robot/blob/f89deb7/src/SteamRobot.ts#L15)
 
 ## Methods
 
@@ -58,7 +58,7 @@
 
 #### Defined in
 
-[SteamRobot.ts:23](https://github.com/vladislav-puzyrev/steam-robot/blob/4bf90fa/src/SteamRobot.ts#L23)
+[SteamRobot.ts:23](https://github.com/vladislav-puzyrev/steam-robot/blob/f89deb7/src/SteamRobot.ts#L23)
 
 ___
 
@@ -78,4 +78,4 @@ ___
 
 #### Defined in
 
-[SteamRobot.ts:19](https://github.com/vladislav-puzyrev/steam-robot/blob/4bf90fa/src/SteamRobot.ts#L19)
+[SteamRobot.ts:19](https://github.com/vladislav-puzyrev/steam-robot/blob/f89deb7/src/SteamRobot.ts#L19)

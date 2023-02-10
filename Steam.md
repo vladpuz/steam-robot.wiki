@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[types/Steam.ts:9](https://github.com/vladislav-puzyrev/steam-robot/blob/4bf90fa/src/types/Steam.ts#L9)
+[types/Steam.ts:9](https://github.com/vladislav-puzyrev/steam-robot/blob/f89deb7/src/types/Steam.ts#L9)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[types/Steam.ts:10](https://github.com/vladislav-puzyrev/steam-robot/blob/4bf90fa/src/types/Steam.ts#L10)
+[types/Steam.ts:10](https://github.com/vladislav-puzyrev/steam-robot/blob/f89deb7/src/types/Steam.ts#L10)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-[types/Steam.ts:11](https://github.com/vladislav-puzyrev/steam-robot/blob/4bf90fa/src/types/Steam.ts#L11)
+[types/Steam.ts:11](https://github.com/vladislav-puzyrev/steam-robot/blob/f89deb7/src/types/Steam.ts#L11)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[types/Steam.ts:12](https://github.com/vladislav-puzyrev/steam-robot/blob/4bf90fa/src/types/Steam.ts#L12)
+[types/Steam.ts:12](https://github.com/vladislav-puzyrev/steam-robot/blob/f89deb7/src/types/Steam.ts#L12)
 
 ___
 
@@ -58,4 +58,4 @@ ___
 
 #### Defined in
 
-[types/Steam.ts:8](https://github.com/vladislav-puzyrev/steam-robot/blob/4bf90fa/src/types/Steam.ts#L8)
+[types/Steam.ts:8](https://github.com/vladislav-puzyrev/steam-robot/blob/f89deb7/src/types/Steam.ts#L8)

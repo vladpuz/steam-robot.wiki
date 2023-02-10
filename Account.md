@@ -26,7 +26,7 @@
 
 #### Defined in
 
-[types/Account.ts:7](https://github.com/vladislav-puzyrev/steam-robot/blob/4bf90fa/src/types/Account.ts#L7)
+[types/Account.ts:7](https://github.com/vladislav-puzyrev/steam-robot/blob/f89deb7/src/types/Account.ts#L7)
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-[types/Account.ts:5](https://github.com/vladislav-puzyrev/steam-robot/blob/4bf90fa/src/types/Account.ts#L5)
+[types/Account.ts:5](https://github.com/vladislav-puzyrev/steam-robot/blob/f89deb7/src/types/Account.ts#L5)
 
 ___
 
@@ -46,7 +46,7 @@ ___
 
 #### Defined in
 
-[types/Account.ts:6](https://github.com/vladislav-puzyrev/steam-robot/blob/4bf90fa/src/types/Account.ts#L6)
+[types/Account.ts:6](https://github.com/vladislav-puzyrev/steam-robot/blob/f89deb7/src/types/Account.ts#L6)
 
 ___
 
@@ -56,7 +56,7 @@ ___
 
 #### Defined in
 
-[types/Account.ts:3](https://github.com/vladislav-puzyrev/steam-robot/blob/4bf90fa/src/types/Account.ts#L3)
+[types/Account.ts:3](https://github.com/vladislav-puzyrev/steam-robot/blob/f89deb7/src/types/Account.ts#L3)
 
 ___
 
@@ -66,7 +66,7 @@ ___
 
 #### Defined in
 
-[types/Account.ts:8](https://github.com/vladislav-puzyrev/steam-robot/blob/4bf90fa/src/types/Account.ts#L8)
+[types/Account.ts:8](https://github.com/vladislav-puzyrev/steam-robot/blob/f89deb7/src/types/Account.ts#L8)
 
 ___
 
@@ -76,7 +76,7 @@ ___
 
 #### Defined in
 
-[types/Account.ts:4](https://github.com/vladislav-puzyrev/steam-robot/blob/4bf90fa/src/types/Account.ts#L4)
+[types/Account.ts:4](https://github.com/vladislav-puzyrev/steam-robot/blob/f89deb7/src/types/Account.ts#L4)
 
 ___
 
@@ -86,4 +86,4 @@ ___
 
 #### Defined in
 
-[types/Account.ts:2](https://github.com/vladislav-puzyrev/steam-robot/blob/4bf90fa/src/types/Account.ts#L2)
+[types/Account.ts:2](https://github.com/vladislav-puzyrev/steam-robot/blob/f89deb7/src/types/Account.ts#L2)

@@ -46,7 +46,7 @@
 
 #### Defined in
 
-[types/Middleware.ts:4](https://github.com/vladislav-puzyrev/steam-robot/blob/4bf90fa/src/types/Middleware.ts#L4)
+[types/Middleware.ts:4](https://github.com/vladislav-puzyrev/steam-robot/blob/f89deb7/src/types/Middleware.ts#L4)
 
 ___
 
@@ -77,4 +77,4 @@ ___
 
 #### Defined in
 
-[types/Starter.ts:4](https://github.com/vladislav-puzyrev/steam-robot/blob/4bf90fa/src/types/Starter.ts#L4)
+[types/Starter.ts:4](https://github.com/vladislav-puzyrev/steam-robot/blob/f89deb7/src/types/Starter.ts#L4)
