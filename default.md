@@ -1,10 +1,10 @@
-# Class: default<AccountOptions\>
+# Class: default<T\>
 
 ## Type parameters
 
 | Name | Type |
 | :------ | :------ |
-| `AccountOptions` | `void` |
+| `T` | `Record`<`string`, `unknown`\> |
 
 ## Table of contents
 
@@ -15,50 +15,64 @@
 ### Methods
 
 - [start](../wiki/default#start)
+- [stop](../wiki/default#stop)
 - [use](../wiki/default#use)
 
 ## Constructors
 
 ### constructor
 
-• **new default**<`AccountOptions`\>(`account`)
+• **new default**<`T`\>(`account`)
 
 #### Type parameters
 
 | Name | Type |
 | :------ | :------ |
-| `AccountOptions` | `void` |
+| `T` | `Record`<`string`, `unknown`\> |
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `account` | [`Account`](../wiki/Account)<`AccountOptions`\> |
+| `account` | [`Account`](../wiki/Account)<`T`\> |
 
 #### Defined in
 
-[SteamRobot.ts:15](https://github.com/vladislav-puzyrev/steam-robot/blob/f89deb7/src/SteamRobot.ts#L15)
+[SteamRobot.ts:18](https://github.com/vladislav-puzyrev/steam-robot/blob/6af5b36/src/SteamRobot.ts#L18)
 
 ## Methods
 
 ### start
 
-▸ **start**(`interval`, `starter?`): `Promise`<`void`\>
+▸ **start**(`delay?`): `Promise`<[`Steam`](../wiki/Steam)\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `interval` | `number` |
-| `starter?` | ``null`` \| [`Starter`](../wiki/Exports#starter)<`AccountOptions`\> |
+| `delay?` | ``null`` \| `number` |
 
 #### Returns
 
-`Promise`<`void`\>
+`Promise`<[`Steam`](../wiki/Steam)\>
 
 #### Defined in
 
-[SteamRobot.ts:23](https://github.com/vladislav-puzyrev/steam-robot/blob/f89deb7/src/SteamRobot.ts#L23)
+[SteamRobot.ts:26](https://github.com/vladislav-puzyrev/steam-robot/blob/6af5b36/src/SteamRobot.ts#L26)
+
+___
+
+### stop
+
+▸ **stop**(): `void`
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[SteamRobot.ts:123](https://github.com/vladislav-puzyrev/steam-robot/blob/6af5b36/src/SteamRobot.ts#L123)
 
 ___
 
@@ -70,7 +84,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `middleware` | [`Middleware`](../wiki/Exports#middleware)<`AccountOptions`\> |
+| `middleware` | [`Middleware`](../wiki/Exports#middleware)<`T`\> |
 
 #### Returns
 
@@ -78,4 +92,4 @@ ___
 
 #### Defined in
 
-[SteamRobot.ts:19](https://github.com/vladislav-puzyrev/steam-robot/blob/f89deb7/src/SteamRobot.ts#L19)
+[SteamRobot.ts:22](https://github.com/vladislav-puzyrev/steam-robot/blob/6af5b36/src/SteamRobot.ts#L22)
